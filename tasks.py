@@ -8,4 +8,8 @@ def list_tasks():
 
 
 def get_pending_tasks():
+  """Return tiles of all incomplete tasks.""
   return [t["title"] for t in tasks if not t["done"]]
+
+def count_pending():
+  return len(get_pending_tasks())
